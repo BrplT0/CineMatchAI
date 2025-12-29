@@ -1,0 +1,22 @@
+# Python artifacts
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Virtual Environment
+.venv/
+venv/
+env/
+poetry.lock
+
+# IDE settings
+.idea/
+.vscode/
+*.swp
+
+# Datasets (Keep heavy files local)
+dataset/
+
+# Mac OS specific
+.DS_Store
