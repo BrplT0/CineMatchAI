@@ -4,7 +4,7 @@ import os
 
 
 class MovieRecommender:
-    def __init__(self, dataset_path="dataset/MovieLens-Latest-Small"):
+    def __init__(self, dataset_path="dataset/ml-latest-small"):
         self.movies_path = os.path.join(dataset_path, "movies.csv")
         self.ratings_path = os.path.join(dataset_path, "ratings.csv")
         self.user_movie_matrix = None
